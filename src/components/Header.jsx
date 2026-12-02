@@ -1,22 +1,3 @@
-// import { Layout, Typography } from "antd";
-
-// const { Header: AntHeader } = Layout;
-// const { Title } = Typography;
-
-// function Header() {
-//   const appName = "My Personal Profile";
-
-//   return (
-//     <AntHeader className="header">
-//       <Title level={3} className="header-title">
-//         {appName}
-//       </Title>
-//     </AntHeader>
-//   );
-// }
-
-// export default Header;
-
 import { Layout, Typography } from "antd";
 
 const { Header: AntHeader } = Layout;
